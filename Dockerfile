@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL org.opencontainers.image.title="dnsmasq-relay" \
       org.opencontainers.image.description="DHCP relay across VLANs using dnsmasq" \
       org.opencontainers.image.source="https://github.com/modem7/dnsmasq-relay" \
