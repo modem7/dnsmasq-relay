@@ -16,7 +16,7 @@ steps:
   # package is deliberately left unpinned there so every rebuild picks up
   # Alpine's latest security backport automatically.
   - name: prepare-tags
-    image: alpine:3.24
+    image: alpine:3.25
     commands:
       - apk update -q
       - pkg_ver=$(apk list -a dnsmasq 2>/dev/null | head -1 | awk '{print $1}' | sed -E 's/^dnsmasq-//')
